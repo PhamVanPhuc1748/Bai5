@@ -1,0 +1,11 @@
+E:\code\baitapvenhaC#\bai5\bai5\bin\Debug\bai5.exe.config
+E:\code\baitapvenhaC#\bai5\bai5\bin\Debug\bai5.exe
+E:\code\baitapvenhaC#\bai5\bai5\bin\Debug\bai5.pdb
+E:\code\baitapvenhaC#\bai5\bai5\obj\Debug\bai5.csproj.AssemblyReference.cache
+E:\code\baitapvenhaC#\bai5\bai5\obj\Debug\bai5.Form1.resources
+E:\code\baitapvenhaC#\bai5\bai5\obj\Debug\bai5.Properties.Resources.resources
+E:\code\baitapvenhaC#\bai5\bai5\obj\Debug\bai5.csproj.GenerateResource.cache
+E:\code\baitapvenhaC#\bai5\bai5\obj\Debug\bai5.csproj.CoreCompileInputs.cache
+E:\code\baitapvenhaC#\bai5\bai5\obj\Debug\bai5.exe
+E:\code\baitapvenhaC#\bai5\bai5\obj\Debug\bai5.pdb
+E:\code\baitapvenhaC#\bai5\bai5\obj\Debug\bai5.exe.config
